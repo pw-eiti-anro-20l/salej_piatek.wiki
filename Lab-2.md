@@ -15,7 +15,7 @@ urdf.yaml - plik zawierający przekonwertowane wartości parametrów z tabeli DH
 * Konwerter tabeli DH
 1. wpisujemy dane do pliku dh.json,
 2. przechodzimy do folderu yaml,
-3. używamy komendy 'roslaunch lab2 dhconverter.py'
+3. używamy komendy 'rosrun lab2 dhconverter.py'
 * Wyświetlenie modelu robota
 1. używamy jednej z komend:
 'roslaunch lab2 static.launch' (dla robota statycznego) / 'roslaunch lab2 moving.launch' (dla robota mobilnego)
