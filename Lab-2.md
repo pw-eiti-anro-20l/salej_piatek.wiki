@@ -10,3 +10,12 @@ static.urdf i moving.urdf - zawierają reprezentacje robotów utworzone na podst
 * yaml - 
 dh.json - plik do którego wprowadzamy tabelę DH.
 urdf.yaml - plik zawierający przekonwertowane wartości parametrów z tabeli DH.
+
+## Sposób uruchomienia:
+* Konwerter tabeli DH
+1. wpisujemy dane do pliku dh.json,
+2. przechodzimy do folderu yaml,
+3. używamy komendy 'roslaunch lab2 dhconverter.py'
+* Wyświetlenie modelu robota
+1. używamy jednej z komend:
+'roslaunch anro2 static.launch' (dla robota statycznego) / 'roslaunch anro2 moving.launch' (dla robota mobilnego)
