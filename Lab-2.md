@@ -18,4 +18,4 @@ urdf.yaml - plik zawierający przekonwertowane wartości parametrów z tabeli DH
 3. używamy komendy 'roslaunch lab2 dhconverter.py'
 * Wyświetlenie modelu robota
 1. używamy jednej z komend:
-'roslaunch anro2 static.launch' (dla robota statycznego) / 'roslaunch anro2 moving.launch' (dla robota mobilnego)
+'roslaunch lab2 static.launch' (dla robota statycznego) / 'roslaunch lab2 moving.launch' (dla robota mobilnego)
