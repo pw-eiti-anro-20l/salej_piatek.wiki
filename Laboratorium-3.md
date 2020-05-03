@@ -20,7 +20,6 @@
 * _KDL_DKIN.py_ - program wczytuje pliki json, a następnie oblicza kinematykę prostą jeżeli wartości zadane mieszczą się w ograniczeniach; przeprowadza obliczenia z wykorzystaniem biblioteki KDL; publikuje wynik w postaci obiektu PoseStamped w temacie nkdl_pose oraz w postaci Marker w temacie nkdl_visual
 
 ## Uruchamianie pakietu
-### Uruchamianie z plikiem _NONKDL_DKIN.py_
 1. source /opt/ros/melodic/setup.bash 
 2. source devel/setup.bash
 3. cd src/salej_piatek/lab_3/launch
@@ -28,5 +27,5 @@
 
 ## Uzyskane efekty
 ### Po uruchomieniu _comparison.launch_ otrzymaliśmy model zgodny z zadanymi parametrami
-file:///home/msalej/Pobrane/compare.png
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_3/pictures/compare.png)
 
