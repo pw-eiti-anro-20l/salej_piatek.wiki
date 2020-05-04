@@ -29,3 +29,22 @@
 ### Po uruchomieniu _comparison.launch_ otrzymaliśmy model zgodny z zadanymi parametrami
 ![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_3/pictures/compare.png)
 
+### Model poprawnie stosuje się również do ustawionych limitów ruchu połączeń
+#### Wizualizacja ograniczenia dla _joint_1_
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_3/pictures/j1.png)
+
+#### Wizualizacja ograniczenia dla _joint_2_
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_3/pictures/j2.png)
+
+#### Wizualizacja ograniczenia dla _joint_3_
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_3/pictures/j3.png)
+
+### Komunikacja w manipulatorze z wykorzystaniem węzłów **NONKDL**, * KDL oraz **robot_state_publisher**
+#### Węzły oraz tematy:
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_3/pictures/rqtgraph.png)
+#### Pełny graf:
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_3/pictures/rosgraph2.png)
+
+### Wykres porównujący położenie końcówki robota w zależności od użytego programu
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_3/pictures/plot1.png)
+Jak łatwo zauważyć, niezależnie od użytego programu, wyniki pokrywają się.
