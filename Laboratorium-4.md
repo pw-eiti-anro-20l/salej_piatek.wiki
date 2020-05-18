@@ -32,9 +32,19 @@
 * _dla węzła jint:_ `rosservice call /jint_control_srv -- <joint1> <joint2> <joint3> <czas> <funkcja>` , gdzie w  miejscu funkcji wspisujemy linear lub quadratic;
 * _dla węzła oint:_ `rosservice call /oint_control_srv -- <x> <y> <z> <qx> <qy> <qz> <qw> <czas> <funkcja>` , gdzie w  miejscu funkcji wspisujemy linear lub quadratic; 
 
-## Testy - węzeł oint 
-![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/1.png)
+## Testy - węzeł oint
+Przykładowa zmiana położenia prezentowana w programie rviz:
 ![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/2.png)
-![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/3.png)
+
+Zmiana położenia z [0 0 0] na [1 3 2] z użyciem interpolacji funkcją liniową:
 ![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/4.png)
+
+Zmiana orientacji z [0 0 0 0] na [1 2 3 1.5] z użyciem interpolacji funkcją liniową:
 ![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/5.png)
+
+Zmiana położenia z [0 0 0] na [1 3 2] z użyciem interpolacji funkcją kwadratową:
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/1.png)
+
+Zmiana orientacji z [0 0 0 0] na [1 2 3 1.5] z użyciem interpolacji funkcją kwadratową:
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/3.png)
+
