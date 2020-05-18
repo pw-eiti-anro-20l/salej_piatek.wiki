@@ -20,7 +20,9 @@
 * _oint.py_ - [todo]
 
 ### Folder "srv"
-* _JintServiceStruct.srv_ - [todo]
-* _OintServiceStruct.srv_ - [todo]
+* _JintServiceStruct.srv_ - definiuje strukturę usługi wykorzystywanej do komunikacji z węzłem jint.
+* _OintServiceStruct.srv_ - definiuje strukturę usługi wykorzystywanej do komunikacji z węzłem oint.
 
 ## Uruchamianie pakietu
+1. Otwieramy 3 terminale.
+2. W każdym przechodzimy do catkin_ws i wykonujemy polecenie `source ./devel/setup.bash`
