@@ -29,5 +29,5 @@
 3. W pierwszym terminalu wykonujemy polecenie `roslaunch lab4 rviz.launch`.
 4. W drugim terminalu wykonujemy po kolei polecenia: `catkin_make install` , `rosrun lab4 jint.py` lub `rosrun lab4 oint.py` 
 5. W trzecim terminalu wywołujemy procedury poleceniami:
-*dla węzła jint: `rosservice call /jint_control_srv -- <joint1> <joint2> <joint3> <czas> <funkcja>` , gdzie w  miejscu funkcji wspisujemy linear lub quadratic;
-*dla węzła oint: `rosservice call /oint_control_srv -- <x> <y> <z> <qx> <qy> <qz> <qw> <czas> <funkcja>` , gdzie w  miejscu funkcji wspisujemy linear lub quadratic; 
+* _dla węzła jint:_ `rosservice call /jint_control_srv -- <joint1> <joint2> <joint3> <czas> <funkcja>` , gdzie w  miejscu funkcji wspisujemy linear lub quadratic;
+* _dla węzła oint:_ `rosservice call /oint_control_srv -- <x> <y> <z> <qx> <qy> <qz> <qw> <czas> <funkcja>` , gdzie w  miejscu funkcji wspisujemy linear lub quadratic; 
