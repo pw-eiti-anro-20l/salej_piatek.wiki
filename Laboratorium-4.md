@@ -34,3 +34,7 @@
 
 ## Testy - węzeł oint 
 ![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/1.png)
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/2.png)
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/3.png)
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/4.png)
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/5.png)
