@@ -17,7 +17,7 @@
 
 ### Folder "scripts"
 * _jint.py_ - [todo]
-* _oint.py_ - [todo]
+* _oint.py_ - program realizujący węzeł oint. Węzeł możliwia interpolację zmiany położenia i orientacji funkcją liniową raz kwadratową. Sprawdza także, czy wprowadzone dane są poprawne (np. czy czas jest dodatni). Publikuje wiadomości na tematach `/oint_pose`(aktualny stan układu) oraz `/oint_path`(położenie układu wykorzystywane do rysowania trajektorii ruchu.  
 
 ### Folder "srv"
 * _JintServiceStruct.srv_ - definiuje strukturę usługi wykorzystywanej do komunikacji z węzłem jint.
