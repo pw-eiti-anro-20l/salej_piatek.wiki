@@ -16,11 +16,11 @@
 ### Folder "rviz" - pliki konfiguracyjne rviza.
 
 ### Folder "scripts"
-*- jint.py - [todo]
-*- oint.py - [todo]
+* _jint.py_ - [todo]
+* _oint.py_ - [todo]
 
 ### Folder "srv"
-*- JintServiceStruct.srv - [todo]
-*- OintServiceStruct.srv - [todo]
+* _JintServiceStruct.srv_ - [todo]
+* _OintServiceStruct.srv_ - [todo]
 
 ## Uruchamianie pakietu
