@@ -16,7 +16,7 @@
 ### Folder "rviz" - pliki konfiguracyjne rviza.
 
 ### Folder "scripts"
-* _jint.py_ - [todo]
+* _jint.py_ - program realizujący węzeł jint, który interpoluje zadaną trajektorię funkcją liniową lub kwadratową w zależności od wyboru. Sprawdza czy wpisywane parametry przemieszczenia są zgodne z ograniczeniami, a następnie realizuje interpolację i rysuje otrzymaną trajektorię. Publikuje wiadomości na tematach 'interpolation' oraz 'jint_path'.            
 * _oint.py_ - program realizujący węzeł oint. Węzeł możliwia interpolację zmiany położenia i orientacji funkcją liniową raz kwadratową. Sprawdza także, czy wprowadzone dane są poprawne (np. czy czas jest dodatni). Publikuje wiadomości na tematach `/oint_pose`(aktualny stan układu) oraz `/oint_path`(położenie układu wykorzystywane do rysowania trajektorii ruchu.  
 
 ### Folder "srv"
