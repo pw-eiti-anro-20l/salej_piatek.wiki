@@ -33,4 +33,4 @@
 * _dla węzła oint:_ `rosservice call /oint_control_srv -- <x> <y> <z> <qx> <qy> <qz> <qw> <czas> <funkcja>` , gdzie w  miejscu funkcji wspisujemy linear lub quadratic; 
 
 ## Testy - węzeł oint 
-![](lab_4/pictures/1.png)
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/1.png)
