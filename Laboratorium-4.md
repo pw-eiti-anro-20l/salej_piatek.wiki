@@ -32,6 +32,10 @@
 * _dla węzła jint:_ `rosservice call /jint_control_srv -- <joint1> <joint2> <joint3> <czas> <funkcja>` , gdzie w  miejscu funkcji wspisujemy linear lub quadratic;
 * _dla węzła oint:_ `rosservice call /oint_control_srv -- <x> <y> <z> <qx> <qy> <qz> <qw> <czas> <funkcja>` , gdzie w  miejscu funkcji wspisujemy linear lub quadratic; 
 
+## Struktura
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/6.png)
+
+
 ## Testy - węzeł oint
 1. Przykładowa zmiana położenia prezentowana w programie rviz:
 ![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/2.png)
