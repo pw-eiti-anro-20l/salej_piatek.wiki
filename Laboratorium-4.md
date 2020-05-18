@@ -31,3 +31,6 @@
 5. W trzecim terminalu wywołujemy procedury poleceniami:
 * _dla węzła jint:_ `rosservice call /jint_control_srv -- <joint1> <joint2> <joint3> <czas> <funkcja>` , gdzie w  miejscu funkcji wspisujemy linear lub quadratic;
 * _dla węzła oint:_ `rosservice call /oint_control_srv -- <x> <y> <z> <qx> <qy> <qz> <qw> <czas> <funkcja>` , gdzie w  miejscu funkcji wspisujemy linear lub quadratic; 
+
+## Testy - węzeł oint 
+![](lab_4/pictures/1.png)
