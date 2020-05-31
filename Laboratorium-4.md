@@ -60,10 +60,10 @@ Wszystkie powyższe testy dały oczekiwany rezultat.
 ![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/8.png)
 
 2. Zmiana położenia stawów z [0 0 0] na [0.1 -0.2 -0.15] z użyciem interpolacji funkcją liniową:
-![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/9.png)
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/10.png)
 
 3. Zmiana położenia stawów z [0 0 0] na [0.1 -0.2 -0.15] z użyciem interpolacji funkcją kwadratową:
-![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/10.png)
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/9.png)
 
 Wszystkie powyższe testy dały oczekiwany rezultat.
 
