@@ -34,6 +34,7 @@
 
 ## Struktura
 ![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/6.png)
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/7.png)
 
 
 ## Testy - węzeł oint
@@ -56,13 +57,13 @@ Wszystkie powyższe testy dały oczekiwany rezultat.
 
 ## Testy - węzeł jint
 1. Przykładowa zmiana położenia prezentowana w programie rviz:
-![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/2.png)
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/8.png)
 
 2. Zmiana położenia stawów z [0 0 0] na [0.1 -0.2 -0.15] z użyciem interpolacji funkcją liniową:
-![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/4.png)
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/9.png)
 
 3. Zmiana położenia stawów z [0 0 0] na [0.1 -0.2 -0.15] z użyciem interpolacji funkcją kwadratową:
-![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/5.png)
+![](https://github.com/pw-eiti-anro-20l/salej_piatek/blob/master/lab_4/pictures/10.png)
 
 Wszystkie powyższe testy dały oczekiwany rezultat.
 
