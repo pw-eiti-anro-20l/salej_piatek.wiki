@@ -7,7 +7,7 @@
 * _urdf.yaml_ - plik zawierający przekonwertowane wartości parametrów z tabeli DH.
 
 ### Folder "launch"
-* -rviz.launch - uruchamia węzeł joint_state_publisher oraz robot_state_publisher, program rviz, oraz wyświetla utworzonego na wcześniejszych zajęciach robota. 
+* rviz.launch - uruchamia węzeł joint_state_publisher oraz robot_state_publisher, program rviz, oraz wyświetla utworzonego na wcześniejszych zajęciach robota. 
 
 ### Folder "models"
 * _move.urdf_ - zawiera reprezentację robota o ruchomych połączeniach, utworzoną na podstawie zadanych parametrów.
